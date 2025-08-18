@@ -29,7 +29,7 @@ export default function Navigation() {
               <img 
                 src={tekoLogo} 
                 alt="TEKO PTV Logo" 
-                className="h-10 w-auto"
+                className="h-12 w-auto"
               />
             </div>
           </Link>
