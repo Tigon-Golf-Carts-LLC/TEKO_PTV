@@ -1,5 +1,6 @@
 import { Link } from 'wouter';
 import { Phone } from 'lucide-react';
+import tekoLogo from "@assets/TEKO PTV_1755522909061.png";
 
 export default function Footer() {
   return (
@@ -8,9 +9,12 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-8">
           {/* Company Info */}
           <div className="md:col-span-2">
-            <div className="logo-text text-3xl mb-4">
-              <span className="text-white">TEKO</span>
-              <span className="teko-gradient-text ml-1">PTV</span>
+            <div className="mb-4">
+              <img 
+                src={tekoLogo} 
+                alt="TEKO PTV Logo" 
+                className="h-12 w-auto"
+              />
             </div>
             <p className="text-gray-400 mb-6 max-w-md">
               TEKO Personal Transportation Vehicle - Revolutionizing personal mobility with innovative, 

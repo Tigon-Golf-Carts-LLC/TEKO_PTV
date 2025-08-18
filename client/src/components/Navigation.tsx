@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'wouter';
+import tekoLogo from "@assets/TEKO PTV_1755522909061.png";
 import { Button } from "@/components/ui/button";
 import { Menu, X, ChevronDown } from "lucide-react";
 import {
@@ -24,9 +25,12 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/">
-            <div className="logo-text text-2xl cursor-pointer">
-              <span className="text-[hsl(var(--teko-navy))]">TEKO</span>
-              <span className="teko-gradient-text ml-1">PTV</span>
+            <div className="flex items-center cursor-pointer">
+              <img 
+                src={tekoLogo} 
+                alt="TEKO PTV Logo" 
+                className="h-10 w-auto"
+              />
             </div>
           </Link>
           

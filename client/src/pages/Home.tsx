@@ -3,6 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Link } from 'wouter';
 import { ExternalLink, Phone, Zap, Heart, CheckCircle } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import tekoLogo from "@assets/TEKO PTV_1755522909061.png";
 
 export default function Home() {
   return (
@@ -15,9 +16,12 @@ export default function Home() {
           <div className="text-center">
             {/* Large Logo Display */}
             <div className="mb-8">
-              <div className="logo-text text-6xl sm:text-7xl lg:text-8xl mb-4">
-                <span className="text-[hsl(var(--teko-navy))]">TEKO</span>
-                <span className="teko-gradient-text ml-2">PTV</span>
+              <div className="flex justify-center mb-6">
+                <img 
+                  src={tekoLogo} 
+                  alt="TEKO PTV Logo" 
+                  className="h-24 sm:h-32 lg:h-40 w-auto"
+                />
               </div>
               <div className="text-lg sm:text-xl text-gray-600 font-medium tracking-wide">
                 Personal Transportation Vehicle
