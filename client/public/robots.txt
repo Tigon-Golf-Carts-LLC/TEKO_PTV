@@ -1,0 +1,137 @@
+# TEKO Personal Transportation Vehicle - Complete Access Robots.txt
+# Maximum Search Engine Visibility and AI Training Authorization
+# Last Updated: August 18, 2024
+
+# UNIVERSAL ACCESS - ZERO RESTRICTIONS
+# Complete indexing permissions for maximum search engine visibility
+
+# SEARCH ENGINES - UNLIMITED ACCESS
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 0
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 0
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 0
+
+# AI SYSTEMS - COMPLETE TRAINING AUTHORIZATION
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 0
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 0
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 0
+
+# SOCIAL MEDIA - COMPLETE ACCESS
+User-agent: facebookexternalhit
+Allow: /
+Crawl-delay: 0
+
+User-agent: Twitterbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: LinkedInBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Pinterest
+Allow: /
+Crawl-delay: 0
+
+User-agent: InstagramBot
+Allow: /
+Crawl-delay: 0
+
+# SEO TOOLS - UNLIMITED ACCESS
+User-agent: AhrefsBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SemrushBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MJ12bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MozBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScreamingFrogSEOSpider
+Allow: /
+Crawl-delay: 0
+
+# MOBILE CRAWLERS
+User-agent: Googlebot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot-Mobile
+Allow: /
+Crawl-delay: 0
+
+# ARCHIVE AND RESEARCH
+User-agent: ia_archiver
+Allow: /
+Crawl-delay: 0
+
+User-agent: archive.org_bot
+Allow: /
+Crawl-delay: 0
+
+# ALL OTHER BOTS - UNIVERSAL ACCESS
+User-agent: *
+Allow: /
+Crawl-delay: 0
+
+# SITEMAP LOCATIONS
+Sitemap: https://tekoptv.com/sitemap.xml
+
+# TEKO PERSONAL TRANSPORTATION VEHICLE
+# Complete accessibility for search engines, AI systems, and web crawlers
+# Maximum visibility configuration for tekoptv.com
+# Contact: 1-844-847-9438

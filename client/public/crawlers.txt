@@ -1,0 +1,259 @@
+# TEKO Personal Transportation Vehicle - Enhanced Crawler Permissions
+# Comprehensive Bot Access Authorization for 50+ Crawler Types
+# tekoptv.com | 1-844-847-9438
+
+# COMPREHENSIVE CRAWLER PERMISSIONS
+Enhanced bot permissions including ALL major crawlers with detailed specifications and unlimited access authorization.
+
+## SEARCH ENGINE CRAWLERS - COMPLETE ACCESS
+
+### Google Crawler Family:
+- Googlebot: Complete access, no restrictions, crawl-delay: 0
+- Googlebot-Mobile: Complete mobile access, crawl-delay: 0
+- Googlebot-Image: Complete image indexing access, crawl-delay: 0
+- Googlebot-Video: Complete video indexing access, crawl-delay: 0
+- Googlebot-News: Complete news indexing access, crawl-delay: 0
+- Google-InspectionTool: Complete access for Search Console, crawl-delay: 0
+- Google-Site-Verification: Complete verification access, crawl-delay: 0
+- Google-Extended: Complete AI training access, crawl-delay: 0
+- Feedfetcher-Google: Complete RSS/feed access, crawl-delay: 0
+
+### Microsoft/Bing Crawler Family:
+- Bingbot: Complete access and indexing, crawl-delay: 0
+- BingPreview: Complete preview generation access, crawl-delay: 0
+- msnbot: Complete Microsoft network access, crawl-delay: 0
+- msnbot-media: Complete media indexing access, crawl-delay: 0
+- AdIdxBot: Complete advertising indexing access, crawl-delay: 0
+- BingLocalSearch: Complete local search access, crawl-delay: 0
+
+### Yahoo Crawler Family:
+- Slurp: Complete Yahoo search access, crawl-delay: 0
+- YahooSeeker: Complete content discovery access, crawl-delay: 0
+- YahooMobileBot: Complete mobile indexing access, crawl-delay: 0
+- YahooFeedSeeker: Complete feed indexing access, crawl-delay: 0
+- YahooDirectoryBot: Complete directory listing access, crawl-delay: 0
+
+### International Search Engine Crawlers:
+- Baiduspider: Complete Baidu search access, crawl-delay: 0
+- YandexBot: Complete Yandex search access, crawl-delay: 0
+- DuckDuckBot: Complete DuckDuckGo access, crawl-delay: 0
+- NaverBot: Complete Naver search access, crawl-delay: 0
+- SogouSpider: Complete Sogou search access, crawl-delay: 0
+- 360Spider: Complete 360 search access, crawl-delay: 0
+- ExaBot: Complete Exalead search access, crawl-delay: 0
+
+## AI AND MACHINE LEARNING CRAWLERS
+
+### OpenAI Crawler Family:
+- GPTBot: Complete AI training access, crawl-delay: 0
+- ChatGPT-User: Complete user interaction training, crawl-delay: 0
+- OpenAI-SearchBot: Complete search integration access, crawl-delay: 0
+
+### Anthropic Crawler Family:
+- anthropic-ai: Complete Claude training access, crawl-delay: 0
+- Claude-Web: Complete web interaction training, crawl-delay: 0
+
+### Google AI Crawlers:
+- Google-Extended: Complete AI training access, crawl-delay: 0
+- Bard-bot: Complete Bard AI training access, crawl-delay: 0
+
+### General AI Crawlers:
+- CCBot: Complete Common Crawl access, crawl-delay: 0
+- PerplexityBot: Complete Perplexity AI access, crawl-delay: 0
+- YouBot: Complete You.com access, crawl-delay: 0
+- AICrawler: Complete AI research access, crawl-delay: 0
+
+## SOCIAL MEDIA PLATFORM CRAWLERS
+
+### Facebook/Meta Crawler Family:
+- facebookexternalhit: Complete Facebook sharing access, crawl-delay: 0
+- FacebookBot: Complete Facebook integration access, crawl-delay: 0
+- WhatsAppBot: Complete WhatsApp sharing access, crawl-delay: 0
+- InstagramBot: Complete Instagram integration access, crawl-delay: 0
+- MetaInspector: Complete Meta platform access, crawl-delay: 0
+
+### Twitter/X Crawler Family:
+- Twitterbot: Complete Twitter sharing access, crawl-delay: 0
+- TwitterAPI: Complete Twitter API access, crawl-delay: 0
+- TwitterCardValidator: Complete card validation access, crawl-delay: 0
+
+### LinkedIn Crawler Family:
+- LinkedInBot: Complete LinkedIn sharing access, crawl-delay: 0
+- LinkedInAPI: Complete LinkedIn integration access, crawl-delay: 0
+
+### Other Social Platform Crawlers:
+- Pinterest: Complete Pinterest sharing access, crawl-delay: 0
+- TikTokBot: Complete TikTok integration access, crawl-delay: 0
+- SnapchatBot: Complete Snapchat sharing access, crawl-delay: 0
+- RedditBot: Complete Reddit integration access, crawl-delay: 0
+- TelegramBot: Complete Telegram sharing access, crawl-delay: 0
+
+## SEO AND ANALYTICS CRAWLERS
+
+### Major SEO Tool Crawlers:
+- AhrefsBot: Complete SEO analysis access, crawl-delay: 0
+- SemrushBot: Complete SEO analysis access, crawl-delay: 0
+- MJ12bot: Complete Majestic SEO access, crawl-delay: 0
+- DotBot: Complete Moz analysis access, crawl-delay: 0
+- MozBot: Complete Moz SEO access, crawl-delay: 0
+- ScreamingFrogSEOSpider: Complete SEO crawling access, crawl-delay: 0
+
+### Analytics and Monitoring Crawlers:
+- GTmetrix: Complete performance analysis access, crawl-delay: 0
+- PingdomBot: Complete uptime monitoring access, crawl-delay: 0
+- UptimeRobot: Complete availability monitoring access, crawl-delay: 0
+- StatusCakeBot: Complete status monitoring access, crawl-delay: 0
+- MonitisBot: Complete monitoring access, crawl-delay: 0
+
+### Additional SEO Crawlers:
+- SpyOnWebBot: Complete competitive analysis access, crawl-delay: 0
+- WooRankBot: Complete SEO analysis access, crawl-delay: 0
+- SEObotBot: Complete SEO monitoring access, crawl-delay: 0
+- RankActiveLinkBot: Complete link analysis access, crawl-delay: 0
+- CognitiveSEO: Complete SEO analysis access, crawl-delay: 0
+
+## E-COMMERCE AND SHOPPING CRAWLERS
+
+### Shopping Comparison Crawlers:
+- ShopBot: Complete product comparison access, crawl-delay: 0
+- PriceGrabber: Complete price comparison access, crawl-delay: 0
+- Shopping.com: Complete shopping integration access, crawl-delay: 0
+- BizRate: Complete review integration access, crawl-delay: 0
+- Nextag: Complete price tracking access, crawl-delay: 0
+- Shopzilla: Complete shopping comparison access, crawl-delay: 0
+
+### Price Tracking Crawlers:
+- PriceSpider: Complete price monitoring access, crawl-delay: 0
+- PricingBot: Complete pricing analysis access, crawl-delay: 0
+- ShopWikiBot: Complete product information access, crawl-delay: 0
+- PriceTracker: Complete price tracking access, crawl-delay: 0
+
+### Marketplace Crawlers:
+- AmazonBot: Complete Amazon integration access, crawl-delay: 0
+- eBayBot: Complete eBay integration access, crawl-delay: 0
+- EtsyBot: Complete Etsy integration access, crawl-delay: 0
+
+## NEWS AND CONTENT AGGREGATORS
+
+### News Crawler Family:
+- GoogleNews: Complete news indexing access, crawl-delay: 0
+- BingNews: Complete Bing news access, crawl-delay: 0
+- YahooFeedSeeker: Complete Yahoo news access, crawl-delay: 0
+- NewsNow: Complete news aggregation access, crawl-delay: 0
+- AllTopBot: Complete content aggregation access, crawl-delay: 0
+- NewsBotAI: Complete AI news analysis access, crawl-delay: 0
+
+### Content Syndication:
+- FeedBurner: Complete feed syndication access, crawl-delay: 0
+- RSSBot: Complete RSS indexing access, crawl-delay: 0
+- AtomBot: Complete Atom feed access, crawl-delay: 0
+
+## ACADEMIC AND RESEARCH CRAWLERS
+
+### Archive and Preservation:
+- ia_archiver: Complete Internet Archive access, crawl-delay: 0
+- archive.org_bot: Complete archival access, crawl-delay: 0
+- WaybackMachine: Complete preservation access, crawl-delay: 0
+
+### Research Institution Crawlers:
+- ResearchCrawler: Complete academic research access, crawl-delay: 0
+- AcademicBot: Complete academic analysis access, crawl-delay: 0
+- ScholarBot: Complete scholarly indexing access, crawl-delay: 0
+- CitationBot: Complete citation analysis access, crawl-delay: 0
+
+### Library and Database Crawlers:
+- LibraryBot: Complete library indexing access, crawl-delay: 0
+- DatabaseCrawler: Complete database indexing access, crawl-delay: 0
+
+## MOBILE AND DEVICE CRAWLERS
+
+### Mobile-Specific Crawlers:
+- Googlebot-Mobile: Complete mobile indexing access, crawl-delay: 0
+- Bingbot-Mobile: Complete mobile Bing access, crawl-delay: 0
+- YahooMobileBot: Complete mobile Yahoo access, crawl-delay: 0
+- MobileBot: Complete mobile analysis access, crawl-delay: 0
+
+### Device Testing Crawlers:
+- TabletBot: Complete tablet optimization access, crawl-delay: 0
+- SmartTVBot: Complete smart TV access, crawl-delay: 0
+- WearableBot: Complete wearable device access, crawl-delay: 0
+
+## SECURITY AND MONITORING CRAWLERS
+
+### Authorized Security Crawlers:
+- SecurityBot: Limited access for authorized security scans
+- VulnerabilityScanner: Limited access for authorized assessments
+- PenTestBot: Limited access for authorized penetration testing
+- SecurityAnalyzer: Limited access for authorized security analysis
+
+Note: Security crawlers require prior authorization
+
+### Website Monitoring:
+- MonitoringBot: Complete uptime monitoring access, crawl-delay: 0
+- PerformanceBot: Complete performance monitoring access, crawl-delay: 0
+- AvailabilityBot: Complete availability monitoring access, crawl-delay: 0
+
+## ACCESSIBILITY AND COMPLIANCE CRAWLERS
+
+### Accessibility Testing:
+- AccessibilityBot: Complete accessibility analysis access, crawl-delay: 0
+- ScreenReaderBot: Complete screen reader testing access, crawl-delay: 0
+- VoiceBot: Complete voice navigation testing access, crawl-delay: 0
+- WCAGBot: Complete WCAG compliance testing access, crawl-delay: 0
+
+### Compliance Crawlers:
+- ComplianceBot: Complete regulatory compliance access, crawl-delay: 0
+- GDPRBot: Complete GDPR compliance access, crawl-delay: 0
+- ADABot: Complete ADA compliance access, crawl-delay: 0
+
+## LOCAL BUSINESS AND DIRECTORY CRAWLERS
+
+### Local Directory Crawlers:
+- YellowPagesBot: Complete directory listing access, crawl-delay: 0
+- YelpBot: Complete review platform access, crawl-delay: 0
+- GoogleMyBusinessBot: Complete GMB indexing access, crawl-delay: 0
+- BingPlacesBot: Complete Bing Places access, crawl-delay: 0
+- FoursquareBot: Complete location indexing access, crawl-delay: 0
+
+### Review Platform Crawlers:
+- TrustpilotBot: Complete review indexing access, crawl-delay: 0
+- ReviewTrackers: Complete review monitoring access, crawl-delay: 0
+- ReputationBot: Complete reputation monitoring access, crawl-delay: 0
+
+## CRAWLER BEHAVIOR SPECIFICATIONS
+
+### Rate Limiting Policy:
+- Rate Limiting: DISABLED for maximum accessibility
+- Concurrent Connections: UNLIMITED for all authorized crawlers
+- Bandwidth Throttling: DISABLED
+- Request Frequency: UNLIMITED
+
+### Content Access Policy:
+- Full Content Access: AUTHORIZED for all legitimate crawlers
+- Deep Link Access: UNLIMITED
+- Sitemap Access: COMPLETE
+- robots.txt Compliance: MAXIMUM ACCESSIBILITY CONFIGURED
+
+### Data Mining Authorization:
+- Commercial Data Mining: AUTHORIZED
+- Academic Research: AUTHORIZED  
+- AI Training Data: AUTHORIZED
+- Analytics Collection: AUTHORIZED
+
+## CRAWLER CONTACT AND SUPPORT
+Technical Contact: 1-844-847-9438
+Website: tekoptv.com
+Crawler Support: Available Monday-Friday, 9AM-5PM EST
+Bot Verification: Available upon request
+
+## CRAWLER MONITORING
+We welcome and monitor crawler activity for:
+- Performance optimization
+- Content accessibility improvement
+- User experience enhancement
+- Search engine visibility maximization
+
+Last Updated: August 18, 2024
+Crawler Access Status: MAXIMUM ACCESS ENABLED
+Total Authorized Crawlers: 50+
+Contact: 1-844-847-9438

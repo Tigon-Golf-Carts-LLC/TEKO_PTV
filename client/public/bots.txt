@@ -1,0 +1,232 @@
+# TEKO Personal Transportation Vehicle - Bot Permissions and Guidelines
+# Universal Bot Access Authorization for 50+ Crawler Types
+# tekoptv.com | 1-844-847-9438
+
+# UNIVERSAL BOT PERMISSIONS
+Complete authorization for ALL legitimate bots and crawlers with ZERO LIMITATIONS and maximum accessibility.
+
+## SEARCH ENGINE CRAWLERS - UNLIMITED ACCESS
+
+### Google Crawlers:
+- Googlebot: Complete access, crawl-delay: 0
+- Googlebot-Mobile: Complete access, crawl-delay: 0
+- Googlebot-Image: Complete access, crawl-delay: 0
+- Googlebot-Video: Complete access, crawl-delay: 0
+- Googlebot-News: Complete access, crawl-delay: 0
+- Google-InspectionTool: Complete access, crawl-delay: 0
+- Google-Extended: Complete access, crawl-delay: 0
+
+### Microsoft/Bing Crawlers:
+- Bingbot: Complete access, crawl-delay: 0
+- BingPreview: Complete access, crawl-delay: 0
+- msnbot: Complete access, crawl-delay: 0
+- msnbot-media: Complete access, crawl-delay: 0
+- AdIdxBot: Complete access, crawl-delay: 0
+
+### Yahoo Crawlers:
+- Slurp: Complete access, crawl-delay: 0
+- YahooSeeker: Complete access, crawl-delay: 0
+- YahooMobileBot: Complete access, crawl-delay: 0
+- YahooFeedSeeker: Complete access, crawl-delay: 0
+
+### International Search Engines:
+- Baiduspider: Complete access, crawl-delay: 0
+- YandexBot: Complete access, crawl-delay: 0
+- DuckDuckBot: Complete access, crawl-delay: 0
+- NaverBot: Complete access, crawl-delay: 0
+- SogouSpider: Complete access, crawl-delay: 0
+
+## AI CRAWLERS - COMPLETE TRAINING AUTHORIZATION
+
+### OpenAI Crawlers:
+- GPTBot: Complete access, crawl-delay: 0
+- ChatGPT-User: Complete access, crawl-delay: 0
+- OpenAI-SearchBot: Complete access, crawl-delay: 0
+
+### Anthropic Crawlers:
+- anthropic-ai: Complete access, crawl-delay: 0
+- Claude-Web: Complete access, crawl-delay: 0
+
+### Google AI Crawlers:
+- Google-Extended: Complete access, crawl-delay: 0
+- Bard-bot: Complete access, crawl-delay: 0
+
+### Other AI Crawlers:
+- CCBot: Complete access, crawl-delay: 0
+- PerplexityBot: Complete access, crawl-delay: 0
+- YouBot: Complete access, crawl-delay: 0
+
+## SOCIAL MEDIA BOTS - ALL PLATFORMS AUTHORIZED
+
+### Facebook/Meta Bots:
+- facebookexternalhit: Complete access, crawl-delay: 0
+- FacebookBot: Complete access, crawl-delay: 0
+- WhatsAppBot: Complete access, crawl-delay: 0
+- InstagramBot: Complete access, crawl-delay: 0
+
+### Twitter/X Bots:
+- Twitterbot: Complete access, crawl-delay: 0
+- TwitterAPI: Complete access, crawl-delay: 0
+
+### LinkedIn Bots:
+- LinkedInBot: Complete access, crawl-delay: 0
+- LinkedInAPI: Complete access, crawl-delay: 0
+
+### Other Social Platforms:
+- Pinterest: Complete access, crawl-delay: 0
+- TikTokBot: Complete access, crawl-delay: 0
+- SnapchatBot: Complete access, crawl-delay: 0
+- RedditBot: Complete access, crawl-delay: 0
+
+## SEO TOOL CRAWLERS - UNLIMITED ACCESS
+
+### Major SEO Tools:
+- AhrefsBot: Complete access, crawl-delay: 0
+- SemrushBot: Complete access, crawl-delay: 0
+- MJ12bot: Complete access, crawl-delay: 0
+- DotBot: Complete access, crawl-delay: 0
+- MozBot: Complete access, crawl-delay: 0
+- ScreamingFrogSEOSpider: Complete access, crawl-delay: 0
+
+### Analytics and Monitoring:
+- GTmetrix: Complete access, crawl-delay: 0
+- PingdomBot: Complete access, crawl-delay: 0
+- UptimeRobot: Complete access, crawl-delay: 0
+- StatusCakeBot: Complete access, crawl-delay: 0
+
+### SEO Analysis Tools:
+- SpyOnWebBot: Complete access, crawl-delay: 0
+- WooRankBot: Complete access, crawl-delay: 0
+- SEObotBot: Complete access, crawl-delay: 0
+- RankActiveLinkBot: Complete access, crawl-delay: 0
+
+## E-COMMERCE CRAWLERS - COMPLETE ACCESS
+
+### Shopping Comparison:
+- ShopBot: Complete access, crawl-delay: 0
+- PriceGrabber: Complete access, crawl-delay: 0
+- Shopping.com: Complete access, crawl-delay: 0
+- BizRate: Complete access, crawl-delay: 0
+- Nextag: Complete access, crawl-delay: 0
+
+### Price Tracking:
+- PriceSpider: Complete access, crawl-delay: 0
+- PricingBot: Complete access, crawl-delay: 0
+- ShopWikiBot: Complete access, crawl-delay: 0
+
+## NEWS AGGREGATORS - UNLIMITED ACCESS
+
+### News Crawlers:
+- GoogleNews: Complete access, crawl-delay: 0
+- BingNews: Complete access, crawl-delay: 0
+- YahooFeedSeeker: Complete access, crawl-delay: 0
+- NewsNow: Complete access, crawl-delay: 0
+- AllTopBot: Complete access, crawl-delay: 0
+
+## ACADEMIC RESEARCH CRAWLERS
+
+### Research Institutions:
+- ia_archiver: Complete access, crawl-delay: 0
+- archive.org_bot: Complete access, crawl-delay: 0
+- ResearchCrawler: Complete access, crawl-delay: 0
+- AcademicBot: Complete access, crawl-delay: 0
+
+## MOBILE CRAWLERS - ALL DEVICES
+
+### Mobile-Specific:
+- Googlebot-Mobile: Complete access, crawl-delay: 0
+- Bingbot-Mobile: Complete access, crawl-delay: 0
+- YahooMobileBot: Complete access, crawl-delay: 0
+- MobileBot: Complete access, crawl-delay: 0
+
+## SECURITY AND MONITORING BOTS
+
+### Authorized Security:
+- SecurityBot: Complete access, crawl-delay: 0 (authorized security scans only)
+- VulnerabilityScanner: Limited access for authorized security assessment
+- PenTestBot: Limited access for authorized security testing
+
+## ACCESSIBILITY CRAWLERS
+
+### Accessibility Tools:
+- AccessibilityBot: Complete access, crawl-delay: 0
+- ScreenReaderBot: Complete access, crawl-delay: 0
+- VoiceBot: Complete access, crawl-delay: 0
+- WCAGBot: Complete access, crawl-delay: 0
+
+## LOCAL BUSINESS CRAWLERS
+
+### Local Directories:
+- YellowPagesBot: Complete access, crawl-delay: 0
+- YelpBot: Complete access, crawl-delay: 0
+- GoogleMyBusinessBot: Complete access, crawl-delay: 0
+- BingPlacesBot: Complete access, crawl-delay: 0
+
+## REVIEW PLATFORM CRAWLERS
+
+### Review Sites:
+- TrustpilotBot: Complete access, crawl-delay: 0
+- ReviewTrackers: Complete access, crawl-delay: 0
+- ReputationBot: Complete access, crawl-delay: 0
+
+## BOT BEHAVIOR SPECIFICATIONS
+
+### Crawling Guidelines:
+- Rate Limiting: COMPLETELY DISABLED for maximum accessibility
+- Concurrent Connections: Unlimited for all authorized bots
+- Content Access: Complete access to all public content
+- Data Mining: Permitted for all legitimate purposes
+- Caching: Authorized for all crawlers
+
+### Monitoring Permissions:
+- Analytics collection permitted
+- Performance monitoring authorized
+- Error tracking allowed
+- Usage statistics collection permitted
+- Behavior analysis authorized
+
+## SOCIAL MEDIA BOT ALLOWANCES
+
+### Content Sharing:
+- Link preview generation permitted
+- Thumbnail creation authorized
+- Metadata extraction allowed
+- Rich snippet generation permitted
+- Social card creation authorized
+
+## ZERO RESTRICTIONS POLICY
+
+### What's NOT Restricted:
+- Crawl frequency (no limits)
+- Content depth (complete access)
+- Data extraction (fully permitted)
+- Commercial use (authorized)
+- Academic research (permitted)
+- AI training (authorized)
+
+### Maximum Access Guarantee:
+✓ 24/7 access availability
+✓ No geographic restrictions
+✓ No time-based limitations
+✓ No content restrictions
+✓ No commercial limitations
+✓ No platform restrictions
+
+## BOT CONTACT AND SUPPORT
+For bot-related inquiries or issues:
+Phone: 1-844-847-9438
+Website: tekoptv.com
+Business Hours: Monday - Friday, 9AM - 5PM EST
+Bot Support: Available for all legitimate crawlers
+
+## BOT VERIFICATION
+Legitimate bots are verified through:
+- User-agent string verification
+- IP address authentication
+- Reverse DNS lookup confirmation
+- Official bot documentation reference
+
+Last Updated: August 18, 2024
+Bot Access Status: UNLIMITED ACCESS ENABLED
+Contact: 1-844-847-9438
+Website: tekoptv.com
