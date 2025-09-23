@@ -7,7 +7,7 @@ export default function CorrectionsPolicy() {
     <>
       <SEOHead
         title="Corrections Policy - TEKO Personal Transportation Vehicle"
-        description="TEKO PTV Corrections Policy for addressing errors, inaccuracies, and information updates for Personal Transportation Vehicle content. Contact 1-844-847-9438 to report corrections."
+        description="TEKO PTV Corrections Policy for addressing errors, inaccuracies, and information updates for Personal Transportation Vehicle content with accurate reporting. Call 1-844-844-6638."
         keywords="TEKO corrections policy, PTV error reporting, Personal Transportation Vehicle corrections, TEKO accuracy"
       />
       
@@ -41,8 +41,8 @@ export default function CorrectionsPolicy() {
             </div>
             <p className="text-red-700">
               Contact TEKO Personal Transportation Vehicle at{" "}
-              <a href="tel:1-844-847-9438" className="text-red-600 font-semibold hover:underline">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="text-red-600 font-semibold hover:underline">
+                1-844-844-6638
               </a>{" "}
               to report errors, inaccuracies, or request corrections to published information.
             </p>
@@ -114,7 +114,7 @@ export default function CorrectionsPolicy() {
 
           <h3>How to Report Corrections</h3>
           <ul>
-            <li><strong>Phone Reporting:</strong> Call 1-844-847-9438 to speak with corrections specialists</li>
+            <li><strong>Phone Reporting:</strong> Call 1-844-844-6638 to speak with corrections specialists</li>
             <li><strong>Email Submissions:</strong> Send detailed correction requests to designated email addresses</li>
             <li><strong>Online Forms:</strong> Use correction request forms available on tekoptv.com</li>
             <li><strong>Direct Contact:</strong> Contact relevant department personnel directly</li>
@@ -243,7 +243,7 @@ export default function CorrectionsPolicy() {
           </p>
           <div className="bg-gray-50 p-6 rounded-lg">
             <p className="font-semibold text-[hsl(var(--teko-navy))] mb-2">TEKO Corrections Department</p>
-            <p>Phone: <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-847-9438</a></p>
+            <p>Phone: <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-844-6638</a></p>
             <p>Hours: Monday - Friday, 9AM - 6PM EST</p>
             <p>Website: tekoptv.com</p>
             <p className="text-sm text-gray-600 mt-3">

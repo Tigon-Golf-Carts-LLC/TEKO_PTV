@@ -7,7 +7,7 @@ export default function ReturnPolicy() {
     <>
       <SEOHead
         title="Return Policy - TEKO Personal Transportation Vehicle"
-        description="Learn about TEKO PTV's comprehensive return policy for Personal Transportation Vehicles. Contact 1-844-847-9438 for return assistance and support."
+        description="Learn about TEKO PTV's comprehensive return policy for Personal Transportation Vehicles with easy returns and full support. Call 1-844-844-6638."
         keywords="TEKO return policy, PTV returns, Personal Transportation Vehicle returns, TEKO refund policy"
       />
       
@@ -41,8 +41,8 @@ export default function ReturnPolicy() {
             </div>
             <p className="text-green-700">
               Contact TEKO Personal Transportation Vehicle support at{" "}
-              <a href="tel:1-844-847-9438" className="text-green-600 font-semibold hover:underline">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="text-green-600 font-semibold hover:underline">
+                1-844-844-6638
               </a>{" "}
               to initiate your return process and receive assistance.
             </p>
@@ -83,7 +83,7 @@ export default function ReturnPolicy() {
             To return your TEKO Personal Transportation Vehicle, follow these steps:
           </p>
           <ol>
-            <li><strong>Contact Support:</strong> Call 1-844-847-9438 to initiate the return process</li>
+            <li><strong>Contact Support:</strong> Call 1-844-844-6638 to initiate the return process</li>
             <li><strong>Return Authorization:</strong> Receive a Return Merchandise Authorization (RMA) number</li>
             <li><strong>Packaging:</strong> Securely package the PTV using original materials when possible</li>
             <li><strong>Inspection:</strong> TEKO technicians will inspect the returned Personal Transportation Vehicle</li>
@@ -148,7 +148,7 @@ export default function ReturnPolicy() {
           </p>
           <div className="bg-gray-50 p-6 rounded-lg">
             <p className="font-semibold text-[hsl(var(--teko-navy))] mb-2">TEKO PTV Returns Department</p>
-            <p>Phone: <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-847-9438</a></p>
+            <p>Phone: <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-844-6638</a></p>
             <p>Hours: Monday - Friday, 9AM - 6PM EST</p>
             <p>Website: tekoptv.com</p>
             <p className="text-sm text-gray-600 mt-3">

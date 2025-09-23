@@ -7,7 +7,7 @@ export default function StaffingReport() {
     <>
       <SEOHead
         title="Staffing Report - TEKO Personal Transportation Vehicle"
-        description="TEKO PTV Staffing Report providing transparency on workforce composition, hiring practices, and employment statistics for Personal Transportation Vehicle operations. Contact 1-844-847-9438 for staffing information."
+        description="TEKO PTV Staffing Report providing transparency on workforce composition, hiring practices, and employment statistics for Personal Transportation Vehicle operations with growth opportunities. Call 1-844-844-6638."
         keywords="TEKO staffing report, PTV employment statistics, Personal Transportation Vehicle workforce, TEKO hiring"
       />
       
@@ -41,8 +41,8 @@ export default function StaffingReport() {
             </div>
             <p className="text-gray-700">
               Contact TEKO Personal Transportation Vehicle at{" "}
-              <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
+                1-844-844-6638
               </a>{" "}
               for employment opportunities and staffing information.
             </p>
@@ -247,7 +247,7 @@ export default function StaffingReport() {
           </p>
           <div className="bg-gray-50 p-6 rounded-lg">
             <p className="font-semibold text-[hsl(var(--teko-navy))] mb-2">TEKO Human Resources Department</p>
-            <p>Phone: <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-847-9438</a></p>
+            <p>Phone: <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-844-6638</a></p>
             <p>Hours: Monday - Friday, 9AM - 5PM EST</p>
             <p>Website: tekoptv.com</p>
             <p className="text-sm text-gray-600 mt-3">

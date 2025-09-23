@@ -8,7 +8,10 @@ import tekoLogo from "@assets/TEKO PTV_1755522909061.png";
 export default function Home() {
   return (
     <>
-      <SEOHead />
+      <SEOHead 
+        title="Coming Soon - TEKO Personal Transportation Vehicle"
+        description="Revolutionary personal transportation solutions that will transform how you travel with TEKO PTV's innovative mobility technology. Call 1-844-844-6638."
+      />
       
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-slate-50 to-blue-50 py-20">
@@ -51,13 +54,13 @@ export default function Home() {
                 </Button>
               </a>
               
-              <a href="tel:1-844-847-9438">
+              <a href="tel:1-844-844-6638">
                 <Button 
                   variant="outline" 
                   className="border-2 border-[hsl(var(--teko-navy))] text-[hsl(var(--teko-navy))] px-8 py-4 text-lg font-semibold hover:bg-[hsl(var(--teko-navy))] hover:text-white transition-all duration-300"
                 >
                   <Phone className="mr-2 h-5 w-5" />
-                  1-844-847-9438
+                  1-844-844-6638
                 </Button>
               </a>
             </div>
@@ -252,10 +255,10 @@ export default function Home() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
-            <a href="tel:1-844-847-9438">
+            <a href="tel:1-844-844-6638">
               <Button className="bg-white text-[hsl(var(--teko-navy))] px-8 py-4 text-lg font-semibold hover-lift hover:bg-gray-100">
                 <Phone className="mr-2 h-5 w-5" />
-                Call 1-844-847-9438
+                Call 1-844-844-6638
               </Button>
             </a>
             

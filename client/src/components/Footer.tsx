@@ -22,8 +22,8 @@ export default function Footer() {
             </p>
             <div className="flex items-center text-[hsl(var(--teko-purple))]">
               <Phone className="h-5 w-5 mr-2" />
-              <a href="tel:1-844-847-9438" className="hover:text-white transition-colors">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="hover:text-white transition-colors">
+                1-844-844-6638
               </a>
             </div>
           </div>

@@ -7,7 +7,7 @@ export default function PrivacyPolicy() {
     <>
       <SEOHead
         title="Privacy Policy - TEKO Personal Transportation Vehicle"
-        description="TEKO PTV Privacy Policy explains how we protect your personal information. Contact 1-844-847-9438 for privacy-related questions and concerns."
+        description="TEKO PTV Privacy Policy explains how we protect your personal information with comprehensive data protection measures. Call 1-844-844-6638."
         keywords="TEKO privacy policy, PTV privacy, Personal Transportation Vehicle data protection, TEKO data privacy"
       />
       
@@ -41,8 +41,8 @@ export default function PrivacyPolicy() {
             </div>
             <p className="text-gray-700">
               Contact TEKO Personal Transportation Vehicle at{" "}
-              <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
+                1-844-844-6638
               </a>{" "}
               for any privacy-related questions or concerns.
             </p>
@@ -188,7 +188,7 @@ export default function PrivacyPolicy() {
           </p>
           <div className="bg-gray-50 p-6 rounded-lg">
             <p className="font-semibold text-[hsl(var(--teko-navy))] mb-2">TEKO Privacy Office</p>
-            <p>Phone: <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-847-9438</a></p>
+            <p>Phone: <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-844-6638</a></p>
             <p>Website: tekoptv.com</p>
             <p>Hours: Monday - Friday, 9AM - 6PM EST</p>
             <p className="text-sm text-gray-600 mt-3">

@@ -7,7 +7,7 @@ export default function DiversityPolicy() {
     <>
       <SEOHead
         title="Diversity Policy - TEKO Personal Transportation Vehicle"
-        description="TEKO PTV Diversity Policy promoting inclusion, equality, and diverse workforce in Personal Transportation Vehicle industry. Contact 1-844-847-9438 for diversity initiatives."
+        description="TEKO PTV Diversity Policy promoting inclusion, equality, and diverse workforce in Personal Transportation Vehicle industry with innovative opportunities. Call 1-844-844-6638."
         keywords="TEKO diversity policy, PTV workplace diversity, Personal Transportation Vehicle inclusion, TEKO equality"
       />
       
@@ -41,8 +41,8 @@ export default function DiversityPolicy() {
             </div>
             <p className="text-gray-700">
               Contact TEKO Personal Transportation Vehicle at{" "}
-              <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
+                1-844-844-6638
               </a>{" "}
               for information about our diversity initiatives and inclusion programs.
             </p>
@@ -228,7 +228,7 @@ export default function DiversityPolicy() {
           </p>
           <div className="bg-gray-50 p-6 rounded-lg">
             <p className="font-semibold text-[hsl(var(--teko-navy))] mb-2">TEKO Diversity and Inclusion Office</p>
-            <p>Phone: <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-847-9438</a></p>
+            <p>Phone: <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-844-6638</a></p>
             <p>Hours: Monday - Friday, 9AM - 5PM EST</p>
             <p>Website: tekoptv.com</p>
             <p className="text-sm text-gray-600 mt-3">

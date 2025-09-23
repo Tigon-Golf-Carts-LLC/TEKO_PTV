@@ -7,7 +7,7 @@ export default function PublishingPolicy() {
     <>
       <SEOHead
         title="Publishing Policy - TEKO Personal Transportation Vehicle"
-        description="TEKO PTV Publishing Policy for content, media, and information sharing about Personal Transportation Vehicles. Contact 1-844-847-9438 for publishing guidelines."
+        description="TEKO PTV Publishing Policy for content, media, and information sharing about Personal Transportation Vehicles with professional standards. Call 1-844-844-6638."
         keywords="TEKO publishing policy, PTV content policy, Personal Transportation Vehicle media, TEKO content guidelines"
       />
       
@@ -41,8 +41,8 @@ export default function PublishingPolicy() {
             </div>
             <p className="text-gray-700">
               Contact TEKO Personal Transportation Vehicle at{" "}
-              <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
+                1-844-844-6638
               </a>{" "}
               for content publishing guidelines and permissions.
             </p>
@@ -227,7 +227,7 @@ export default function PublishingPolicy() {
           </p>
           <div className="bg-gray-50 p-6 rounded-lg">
             <p className="font-semibold text-[hsl(var(--teko-navy))] mb-2">TEKO Publishing Department</p>
-            <p>Phone: <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-847-9438</a></p>
+            <p>Phone: <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-844-6638</a></p>
             <p>Hours: Monday - Friday, 9AM - 5PM EST</p>
             <p>Website: tekoptv.com</p>
             <p className="text-sm text-gray-600 mt-3">

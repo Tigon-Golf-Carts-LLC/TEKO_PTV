@@ -7,7 +7,7 @@ export default function TermsConditions() {
     <>
       <SEOHead
         title="Terms & Conditions - TEKO Personal Transportation Vehicle"
-        description="Read the complete Terms & Conditions for TEKO Personal Transportation Vehicle services. Contact TEKO at 1-844-847-9438 for questions about our terms of service."
+        description="Read the complete Terms & Conditions for TEKO Personal Transportation Vehicle services with clear guidelines and requirements. Call 1-844-844-6638."
         keywords="TEKO Terms Conditions, TEKO PTV terms, Personal Transportation Vehicle terms, TEKO agreement"
       />
       
@@ -38,8 +38,8 @@ export default function TermsConditions() {
             </div>
             <p className="text-gray-700">
               Contact TEKO Personal Transportation Vehicle at{" "}
-              <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
+                1-844-844-6638
               </a>{" "}
               for clarification on any terms or conditions.
             </p>
@@ -118,7 +118,7 @@ export default function TermsConditions() {
           </p>
           <div className="bg-gray-50 p-6 rounded-lg">
             <p className="font-semibold text-[hsl(var(--teko-navy))] mb-2">TEKO Personal Transportation Vehicle</p>
-            <p>Phone: <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-847-9438</a></p>
+            <p>Phone: <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-844-6638</a></p>
             <p>Website: tekoptv.com</p>
           </div>
         </article>

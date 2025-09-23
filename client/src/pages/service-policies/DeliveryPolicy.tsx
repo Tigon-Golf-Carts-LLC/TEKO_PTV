@@ -7,7 +7,7 @@ export default function DeliveryPolicy() {
     <>
       <SEOHead
         title="Delivery Policy - TEKO Personal Transportation Vehicle"
-        description="Learn about TEKO PTV delivery options, shipping times, and specialized Personal Transportation Vehicle delivery services. Call 1-844-847-9438 for delivery information."
+        description="Learn about TEKO PTV delivery options, shipping times, and specialized Personal Transportation Vehicle delivery services with professional logistics. Call 1-844-844-6638."
         keywords="TEKO delivery policy, PTV shipping, Personal Transportation Vehicle delivery, TEKO transportation"
       />
       
@@ -41,8 +41,8 @@ export default function DeliveryPolicy() {
             </div>
             <p className="text-green-700">
               Contact TEKO Personal Transportation Vehicle at{" "}
-              <a href="tel:1-844-847-9438" className="text-green-600 font-semibold hover:underline">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="text-green-600 font-semibold hover:underline">
+                1-844-844-6638
               </a>{" "}
               for delivery scheduling and tracking information.
             </p>
@@ -184,7 +184,7 @@ export default function DeliveryPolicy() {
           </p>
           <div className="bg-gray-50 p-6 rounded-lg">
             <p className="font-semibold text-[hsl(var(--teko-navy))] mb-2">TEKO Delivery Support</p>
-            <p>Phone: <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-847-9438</a></p>
+            <p>Phone: <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-844-6638</a></p>
             <p>Hours: Monday - Saturday, 8AM - 8PM EST</p>
             <p>Website: tekoptv.com</p>
             <p className="text-sm text-gray-600 mt-3">

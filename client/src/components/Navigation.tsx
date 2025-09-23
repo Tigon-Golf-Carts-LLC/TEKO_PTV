@@ -100,7 +100,7 @@ export default function Navigation() {
                 </DropdownMenuContent>
               </DropdownMenu>
               
-              <a href="tel:1-844-847-9438">
+              <a href="tel:1-844-844-6638">
                 <Button className="teko-gradient text-white px-4 py-2 text-sm font-medium hover:opacity-90">
                   Call Now
                 </Button>
@@ -150,7 +150,7 @@ export default function Navigation() {
               </Link>
             </div>
             <div className="mx-3 my-2">
-              <a href="tel:1-844-847-9438">
+              <a href="tel:1-844-844-6638">
                 <Button className="w-full teko-gradient text-white">
                   Call Now
                 </Button>

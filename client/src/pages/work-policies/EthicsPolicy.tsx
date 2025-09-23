@@ -7,7 +7,7 @@ export default function EthicsPolicy() {
     <>
       <SEOHead
         title="Ethics Policy - TEKO Personal Transportation Vehicle"
-        description="TEKO PTV Ethics Policy outlining ethical standards, conduct guidelines, and integrity principles for Personal Transportation Vehicle operations. Contact 1-844-847-9438 for ethics inquiries."
+        description="TEKO PTV Ethics Policy outlining ethical standards, conduct guidelines, and integrity principles for Personal Transportation Vehicle operations with unwavering commitment. Call 1-844-844-6638."
         keywords="TEKO ethics policy, PTV business ethics, Personal Transportation Vehicle integrity, TEKO conduct standards"
       />
       
@@ -41,8 +41,8 @@ export default function EthicsPolicy() {
             </div>
             <p className="text-gray-700">
               Contact TEKO Personal Transportation Vehicle at{" "}
-              <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
+                1-844-844-6638
               </a>{" "}
               for ethics guidance, reporting concerns, or policy clarification.
             </p>
@@ -258,7 +258,7 @@ export default function EthicsPolicy() {
           </p>
           <div className="bg-gray-50 p-6 rounded-lg">
             <p className="font-semibold text-[hsl(var(--teko-navy))] mb-2">TEKO Ethics Office</p>
-            <p>Phone: <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-847-9438</a></p>
+            <p>Phone: <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-844-6638</a></p>
             <p>Hours: Monday - Friday, 9AM - 6PM EST</p>
             <p>Website: tekoptv.com</p>
             <p className="text-sm text-gray-600 mt-3">

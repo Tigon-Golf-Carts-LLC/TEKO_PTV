@@ -7,7 +7,7 @@ export default function StoragePolicy() {
     <>
       <SEOHead
         title="Storage Policy - TEKO Personal Transportation Vehicle"
-        description="Learn about TEKO PTV storage services and policies for Personal Transportation Vehicle storage. Contact 1-844-847-9438 for storage options and pricing."
+        description="Learn about TEKO PTV storage services and policies for Personal Transportation Vehicle storage with secure, climate-controlled facilities. Call 1-844-844-6638."
         keywords="TEKO storage policy, PTV storage, Personal Transportation Vehicle storage, TEKO vehicle storage"
       />
       
@@ -41,8 +41,8 @@ export default function StoragePolicy() {
             </div>
             <p className="text-amber-700">
               Contact TEKO Personal Transportation Vehicle at{" "}
-              <a href="tel:1-844-847-9438" className="text-amber-600 font-semibold hover:underline">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="text-amber-600 font-semibold hover:underline">
+                1-844-844-6638
               </a>{" "}
               for storage availability, facility tours, and pricing information.
             </p>
@@ -228,7 +228,7 @@ export default function StoragePolicy() {
           </p>
           <div className="bg-gray-50 p-6 rounded-lg">
             <p className="font-semibold text-[hsl(var(--teko-navy))] mb-2">TEKO Storage Services</p>
-            <p>Phone: <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-847-9438</a></p>
+            <p>Phone: <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-844-6638</a></p>
             <p>Hours: Monday - Saturday, 8AM - 6PM EST</p>
             <p>Website: tekoptv.com</p>
             <p className="text-sm text-gray-600 mt-3">

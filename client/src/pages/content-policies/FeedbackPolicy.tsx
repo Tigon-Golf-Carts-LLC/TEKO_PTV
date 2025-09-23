@@ -7,7 +7,7 @@ export default function FeedbackPolicy() {
     <>
       <SEOHead
         title="Feedback Policy - TEKO Personal Transportation Vehicle"
-        description="TEKO PTV Feedback Policy for customer input, suggestions, and improvement recommendations for Personal Transportation Vehicles. Contact 1-844-847-9438 to share feedback."
+        description="TEKO PTV Feedback Policy for customer input, suggestions, and improvement recommendations for Personal Transportation Vehicles with continuous innovation. Call 1-844-844-6638."
         keywords="TEKO feedback policy, PTV customer feedback, Personal Transportation Vehicle feedback, TEKO suggestions"
       />
       
@@ -41,8 +41,8 @@ export default function FeedbackPolicy() {
             </div>
             <p className="text-green-700">
               Contact TEKO Personal Transportation Vehicle at{" "}
-              <a href="tel:1-844-847-9438" className="text-green-600 font-semibold hover:underline">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="text-green-600 font-semibold hover:underline">
+                1-844-844-6638
               </a>{" "}
               to share your experiences, suggestions, and feedback.
             </p>
@@ -87,7 +87,7 @@ export default function FeedbackPolicy() {
 
           <h3>Direct Communication Channels</h3>
           <ul>
-            <li><strong>Phone Support:</strong> Call 1-844-847-9438 to speak directly with feedback specialists</li>
+            <li><strong>Phone Support:</strong> Call 1-844-844-6638 to speak directly with feedback specialists</li>
             <li><strong>Email Feedback:</strong> Dedicated email channels for structured feedback submission</li>
             <li><strong>Online Forms:</strong> Comprehensive feedback forms available on tekoptv.com</li>
             <li><strong>Live Chat:</strong> Real-time feedback through website chat support</li>
@@ -223,7 +223,7 @@ export default function FeedbackPolicy() {
           </p>
           <div className="bg-gray-50 p-6 rounded-lg">
             <p className="font-semibold text-[hsl(var(--teko-navy))] mb-2">TEKO Customer Feedback Team</p>
-            <p>Phone: <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-847-9438</a></p>
+            <p>Phone: <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-844-6638</a></p>
             <p>Hours: Monday - Friday, 8AM - 7PM EST</p>
             <p>Website: tekoptv.com</p>
             <p className="text-sm text-gray-600 mt-3">

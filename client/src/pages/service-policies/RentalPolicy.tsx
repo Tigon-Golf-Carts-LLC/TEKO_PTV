@@ -7,7 +7,7 @@ export default function RentalPolicy() {
     <>
       <SEOHead
         title="Rental Policy - TEKO Personal Transportation Vehicle"
-        description="Explore TEKO PTV rental options and policies for Personal Transportation Vehicle rentals. Contact 1-844-847-9438 for rental availability and terms."
+        description="Explore TEKO PTV rental options and policies for Personal Transportation Vehicle rentals with flexible programs and competitive rates. Call 1-844-844-6638."
         keywords="TEKO rental policy, PTV rental, Personal Transportation Vehicle rental, TEKO lease options"
       />
       
@@ -41,8 +41,8 @@ export default function RentalPolicy() {
             </div>
             <p className="text-gray-700">
               Contact TEKO Personal Transportation Vehicle at{" "}
-              <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
-                1-844-847-9438
+              <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] font-semibold hover:underline">
+                1-844-844-6638
               </a>{" "}
               for rental availability, pricing, and reservation information.
             </p>
@@ -90,7 +90,7 @@ export default function RentalPolicy() {
             Renting a TEKO Personal Transportation Vehicle is straightforward:
           </p>
           <ol>
-            <li><strong>Reservation:</strong> Call 1-844-847-9438 or visit our website to check availability</li>
+            <li><strong>Reservation:</strong> Call 1-844-844-6638 or visit our website to check availability</li>
             <li><strong>Documentation:</strong> Provide required identification and insurance information</li>
             <li><strong>Safety Briefing:</strong> Complete mandatory PTV operation and safety training</li>
             <li><strong>Inspection:</strong> Pre-rental inspection and condition documentation</li>
@@ -204,7 +204,7 @@ export default function RentalPolicy() {
           </p>
           <div className="bg-gray-50 p-6 rounded-lg">
             <p className="font-semibold text-[hsl(var(--teko-navy))] mb-2">TEKO Rental Services</p>
-            <p>Phone: <a href="tel:1-844-847-9438" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-847-9438</a></p>
+            <p>Phone: <a href="tel:1-844-844-6638" className="text-[hsl(var(--teko-purple))] hover:underline">1-844-844-6638</a></p>
             <p>Hours: Monday - Sunday, 7AM - 9PM EST</p>
             <p>Website: tekoptv.com</p>
             <p className="text-sm text-gray-600 mt-3">
